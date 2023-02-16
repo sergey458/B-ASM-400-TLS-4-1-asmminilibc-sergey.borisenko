@@ -8,7 +8,7 @@
 ## export LD_LIBRARY_PATH=/home/username/my:$LD_LIBRARY_PATH
 
 SRC =	strlen.asm \
-		# strchr.asm \
+		strchr.asm \
 		# strrchr.asm \
 		# memset.asm \
 		# memcpy.asm \
@@ -21,8 +21,8 @@ SRC =	strlen.asm \
 		# strcspn.asm \
 
 SRC_TESTS = tests/test_strlen.c \
+			tests/test_strchr.c \
 			# tests/valentin/strncmp.c \
-			# tests/maxence/test_strrchr.c \
 			# tests/maxence/test_strcmp.c \
 			# tests/maxence/test_strncmp.c \
 			# tests/other/tt_memcpy.c \
