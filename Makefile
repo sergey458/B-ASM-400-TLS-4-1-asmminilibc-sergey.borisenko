@@ -10,9 +10,9 @@
 SRC =	strlen.asm \
 		strchr.asm \
 		strrchr.asm \
+		strcmp.asm \
 		# memset.asm \
 		# memcpy.asm \
-		# strcmp.asm \
 		# memmove.asm \
 		# strncmp.asm \
 		# strcasecmp.asm \
@@ -23,8 +23,8 @@ SRC =	strlen.asm \
 SRC_TESTS = tests/test_strlen.c \
 			tests/test_strchr.c \
 			tests/test_strrchr.c \
+			tests/test_strcmp.c \
 			# tests/valentin/strncmp.c \
-			# tests/maxence/test_strcmp.c \
 			# tests/maxence/test_strncmp.c \
 			# tests/other/tt_memcpy.c \
 			# tests/other/tt_memset.c \

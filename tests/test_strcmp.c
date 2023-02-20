@@ -19,6 +19,8 @@ Test(strcmp, test_strcmp)
     char *str = "Hello World";
     char *str2 = "Hello World";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }
@@ -30,6 +32,8 @@ Test(strcmp, test_strcmp2)
     char *str = "Helo World";
     char *str2 = "Hello World";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }
@@ -41,6 +45,8 @@ Test(strcmp, test_strcmp3)
     char *str = "Hello World";
     char *str2 = "Helo World";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }
@@ -52,6 +58,8 @@ Test(strcmp, test_strcmp4)
     char *str = "Hello World";
     char *str2 = "Hello Worl";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }
@@ -63,6 +71,8 @@ Test(strcmp, test_strcmp5)
     char *str = "Hello Worl";
     char *str2 = "Hello World";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }
@@ -74,6 +84,8 @@ Test(strcmp, test_strcmp6)
     char *str = "Bonjour monde";
     char *str2 = "Hello World";
 
+    //printf("%i\n", my_strcmp(str, str2));
+    //printf("%i\n", strcmp(str, str2));
     cr_assert_eq(my_strcmp(str, str2), strcmp(str, str2));
     dlclose(lib);
 }

@@ -81,12 +81,12 @@ Test(strrchr, test_strrchr6)
     char *(*my_strrchr)(char const *str, int c) = dlsym(lib, "strrchr");
     char *str = "Hello World";
     char c = 0;
-    char *ptrC = c;
+    //char *ptrC = c;
 
     char *res = my_strrchr(str, c);
     char *res2 = strrchr(str, c);
-    printf("A1) %p\n", res);
-    printf("A2) %p\n", res2);
+    //printf("A1) %p\n", res);
+    //printf("A2) %p\n", res2);
     //printf("A3) %c\n", *res);
     //printf("A4) %c\n", *res2);
 
