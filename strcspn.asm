@@ -5,6 +5,8 @@ section .text
     strcspn:
         enter 0, 0
         xor rcx, rcx
+        cmp byte [rsi], 0
+        je strlen
     main:
         mov bl, byte [rdi + rcx]
         mov dl, byte [rsi]
@@ -23,6 +25,16 @@ section .text
         leave
         ret
     notfound:
+        mov rax, rcx
+        leave
+        ret
+
+    strlen:
+        cmp [rdi + rcx], byte 0
+        je empty
+        inc rcx
+        jmp strlen
+    empty:
         mov rax, rcx
         leave
         ret
