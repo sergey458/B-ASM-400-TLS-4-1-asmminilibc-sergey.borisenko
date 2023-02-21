@@ -4,7 +4,9 @@ section .text
     global strrchr
     strrchr:
         enter 0, 0
-        mov rax, 0
+        xor rax, 0
+        cmp sil, 0
+        je exit
     main:
         cmp byte [rdi], 0
         je end
@@ -14,7 +16,22 @@ section .text
         jmp main
     last:
         mov rax, rdi
+        inc rdi
+        jmp main
     end:
+        cmp rax, 0
+        je empty
         leave
         ret
+    empty:
+        mov rax, rdi 
+        leave
+        ret
+    exit:
+        cmp byte [rdi], 0
+        je empty
+        inc rdi
+        jmp exit
+        leave
+        ret 
 
