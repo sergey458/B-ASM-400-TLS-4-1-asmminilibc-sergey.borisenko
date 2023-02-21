@@ -19,6 +19,8 @@ Test(strcspn, test_strcspn)
     char *str = "Hello World";
     char *accept = "o";
 
+    //printf("1) mon: %li\n", my_strcspn(str, accept));
+    //printf("1) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -30,6 +32,8 @@ Test(strcspn, test_strcspn2)
     char *str = "Hello World";
     char *accept = "H";
 
+    //printf("2) mon: %li\n", my_strcspn(str, accept));
+    //printf("2) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -41,6 +45,8 @@ Test(strcspn, test_strcspn3)
     char *str = "Hello World";
     char *accept = "d";
 
+    //printf("3) mon: %li\n", my_strcspn(str, accept));
+    //printf("3) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -52,6 +58,8 @@ Test(strcspn, test_strcspn4)
     char *str = "Hello World";
     char *accept = " ";
 
+    //printf("4) mon: %li\n", my_strcspn(str, accept));
+    //printf("4) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -63,6 +71,8 @@ Test(strcspn, test_strcspn5)
     char *str = "Hello World";
     char *accept = "z";
 
+    //printf("5) mon: %li\n", my_strcspn(str, accept));
+    //printf("5) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -74,6 +84,8 @@ Test(strcspn, test_strcspn6)
     char *str = "Hello World";
     char *accept = "Hd";
 
+    //printf("6) mon: %li\n", my_strcspn(str, accept));
+    //printf("6) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -85,6 +97,8 @@ Test(strcspn, test_strcspn7)
     char *str = "Hello World";
     char *accept = "Ho";
 
+    //printf("7) mon: %li\n", my_strcspn(str, accept));
+    //printf("7) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -96,6 +110,8 @@ Test(strcspn, test_strcspn8)
     char *str = "Hello World";
     char *accept = "Wl";
 
+    //printf("8) mon: %li\n", my_strcspn(str, accept));
+    //printf("8) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -107,8 +123,10 @@ Test(strcspn, test_strcspn9)
     char *str = "Hello World";
     char *accept = "";
 
-    printf("%li\n", my_strcspn(str, accept));
-    printf("%li\n", strcspn(str, accept));
+    //printf("%li\n", my_strcspn(str, accept));
+    //printf("%li\n", strcspn(str, accept));
+    //printf("9) mon: %li\n", my_strcspn(str, accept));
+    //printf("9) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }
@@ -120,6 +138,8 @@ Test(strcspn, test_strcspn10)
     char *str = "";
     char *accept = "Hello World";
 
+    //printf("10) mon: %li\n", my_strcspn(str, accept));
+    //printf("10) vrai: %li\n", strcspn(str, accept));
     cr_assert_eq(my_strcspn(str, accept), strcspn(str, accept));
     dlclose(lib);
 }

@@ -12,19 +12,20 @@ SRC =	strlen.asm \
 		strrchr.asm \
 		strcmp.asm \
 		strncmp.asm \
+		strcspn.asm \
 		# memset.asm \
 		# memcpy.asm \
 		# memmove.asm \
 		# strcasecmp.asm \
 		# strstr.asm \
 		# strpbrk.asm \
-		# strcspn.asm \
 
 SRC_TESTS = tests/test_strlen.c \
 			tests/test_strchr.c \
 			tests/test_strrchr.c \
 			tests/test_strcmp.c \
 			tests/test_strncmp.c \
+			tests/test_strcspn.c \
 			# tests/maxence/test_strncmp.c \
 			# tests/other/tt_memcpy.c \
 			# tests/other/tt_memset.c \
@@ -34,7 +35,6 @@ SRC_TESTS = tests/test_strlen.c \
 			# tests/maxence/test_strcasecmp.c \
 			# tests/maxence/test_strstr.c \
 			# tests/maxence/test_strpbrk.c \
-			# tests/maxence/test_strcspn.c \
 			# tests/maxence/test_memmove.c \
 
 OBJ = ${SRC:.asm=.o}

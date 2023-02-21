@@ -7,11 +7,11 @@ section .text
         xor rcx, rcx
         xor eax, eax
     main:
-        mov bl, byte [rdi + rcx]
-        mov dl, byte [rsi + rcx]
-
         cmp ecx, esi
         je less
+
+        mov bl, byte [rdi + rcx]
+        mov dl, byte [rsi + rcx]
 
         cmp bl, 0
         je end1
