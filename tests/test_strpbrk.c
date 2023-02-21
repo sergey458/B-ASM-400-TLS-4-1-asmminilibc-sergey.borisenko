@@ -19,6 +19,10 @@ Test(strpbrk, test_strpbrk)
     char *str = "Hello World";
     char *accept = "o";
 
+    char *c1 = my_strpbrk(str, accept);
+    char *c2 = strpbrk(str, accept);
+    printf("1) mon: %c\n", *c1);
+    printf("1) vrai: %c\n", *c2);
     cr_assert_str_eq(my_strpbrk(str, accept), strpbrk(str, accept));
     dlclose(lib);
 }
@@ -41,6 +45,10 @@ Test(strpbrk, test_strpbrk3)
     char *str = "Hello World";
     char *accept = "d";
 
+    char *c1 = my_strpbrk(str, accept);
+    char *c2 = strpbrk(str, accept);
+    printf("3) mon: %c\n", *c1);
+    printf("3) vrai: %c\n", *c2);
     cr_assert_str_eq(my_strpbrk(str, accept), strpbrk(str, accept));
     dlclose(lib);
 }
@@ -52,6 +60,10 @@ Test(strpbrk, test_strpbrk4)
     char *str = "Hello World";
     char *accept = " ";
 
+    char *c1 = my_strpbrk(str, accept);
+    char *c2 = strpbrk(str, accept);
+    printf("4) mon: %c\n", *c1);
+    printf("4) vrai: %c\n", *c2);
     cr_assert_str_eq(my_strpbrk(str, accept), strpbrk(str, accept));
     dlclose(lib);
 }
@@ -85,6 +97,10 @@ Test(strpbrk, test_strpbrk7)
     char *str = "Hello World";
     char *accept = "oHd Wo";
 
+    char *c1 = my_strpbrk(str, accept);
+    char *c2 = strpbrk(str, accept);
+    printf("8) mon: |%c|\n", *c1);
+    printf("8) vrai: |%c|\n", *c2);
     cr_assert_str_eq(my_strpbrk(str, accept), strpbrk(str, accept));
     dlclose(lib);
 }
@@ -118,6 +134,10 @@ Test(strpbrk, test_strpbrk11)
     char *str = "";
     char *accept = "abc";
 
+    char *c1 = my_strpbrk(str, accept);
+    char *c2 = strpbrk(str, accept);
+    printf("11) mon: |%c|\n", *c1);
+    printf("11) vrai: |%c|\n", *c2);
     cr_assert_eq(my_strpbrk(str, accept), strpbrk(str, accept));
     dlclose(lib);
 }
