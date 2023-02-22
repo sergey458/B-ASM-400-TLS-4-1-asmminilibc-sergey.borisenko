@@ -5,6 +5,8 @@ section .text
     strrchr:
         enter 0, 0
         xor rax, 0
+        cmp [rdi], byte 0
+        je exit2
         cmp sil, 0
         je exit
     main:
@@ -32,6 +34,10 @@ section .text
         je empty
         inc rdi
         jmp exit
+        leave
+        ret
+    exit2:
+        mov rax, 0
         leave
         ret 
 

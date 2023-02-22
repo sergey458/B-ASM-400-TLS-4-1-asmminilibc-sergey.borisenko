@@ -74,10 +74,10 @@ Test(strrchr, test_strrchr5)
 
     char *res = my_strrchr(str, 'f');
     char *res2 = strrchr(str, 'f');
-    printf("A1) %p\n", res);
-    printf("A2) %p\n", res2);
-    printf("A3) %c\n", *res);
-    printf("A4) %c\n", *res2);
+    //printf("A1) %p\n", res);
+    //printf("A2) %p\n", res2);
+    //printf("A3) %c\n", *res);
+    //printf("A4) %c\n", *res2);
     cr_assert_eq(res, res2);
     dlclose(lib);
 }
