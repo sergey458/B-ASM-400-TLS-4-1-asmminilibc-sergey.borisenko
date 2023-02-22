@@ -52,6 +52,8 @@ Test(strncmp, test_strncmp4)
     char *str = "Hello World";
     char *str2 = "Hello Worl";
 
+    //printf("mon: %i\n", my_strncmp(str, str2, 11));
+    //printf("vrai: %i\n", strncmp(str, str2, 11));
     cr_assert_eq(my_strncmp(str, str2, 11), strncmp(str, str2, 11));
     dlclose(lib);
 }
@@ -65,6 +67,8 @@ Test(strncmp, test_strncmp5)
     int actual = my_strncmp(str, str2, 10);
     int expected = strncmp(str, str2, 10);
 
+    //printf("mon: %i\n", my_strncmp(str, str2, 10));
+    //printf("vrai: %i\n", strncmp(str, str2, 10));
     cr_assert_eq(actual, expected, "actual: %d, expected: %d", actual, expected);
     dlclose(lib);
 }
