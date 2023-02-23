@@ -21,6 +21,8 @@ Test(strcasecmp, test_strcasecmp)
 
     int res = my_strcasecmp(str, str2);
     int res2 = strcasecmp(str, str2);
+    //printf("1) mon: %i\n", res);
+    //printf("1) vrai: %i\n", res2);
     cr_assert_eq(res, res2);
     dlclose(lib);
 }
@@ -34,6 +36,8 @@ Test(strcasecmp, test_strcasecmp2)
 
     int res = my_strcasecmp(str, str2);
     int res2 = strcasecmp(str, str2);
+    //printf("2) mon: %i\n", res);
+    //printf("2) vrai: %i\n", res2);
     cr_assert_eq(res, res2);
     dlclose(lib);
 }
@@ -45,6 +49,8 @@ Test(strcasecmp, test_strcasecmp3)
     char *str = "Hello World";
     char *str2 = "HeLo";
 
+    //printf("3) mon: %i\n", my_strcasecmp(str, str2));
+    //printf("3) vrai: %i\n", strcasecmp(str, str2));
     cr_assert_eq(my_strcasecmp(str, str2), strcasecmp(str, str2));
     dlclose(lib);
 }
