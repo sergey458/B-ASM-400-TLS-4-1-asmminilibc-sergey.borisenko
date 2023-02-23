@@ -30,6 +30,8 @@ Test(strstr, test_strstr2)
     char *str = "hello world je suis fou en fait c'esst assez cool";
     char *str2 = "orld";
 
+    //printf("2) mon: %s\n", my_strstr(str, str2));
+    //printf("2) vrai: %s\n", strstr(str, str2));
     cr_assert_str_eq(my_strstr(str, str2), strstr(str, str2));
     dlclose(lib);
 }
@@ -52,6 +54,8 @@ Test(strstr, test_strstr4)
     char *str = "hello world je suis fou en fait c'esst assez cool";
     char *str2 = "cool";
 
+    //printf("4) mon: %s\n", my_strstr(str, str2));
+    //printf("4) vrai: %s\n", strstr(str, str2));
     cr_assert_str_eq(my_strstr(str, str2), strstr(str, str2));
     dlclose(lib);
 }
@@ -85,6 +89,8 @@ Test(strstr, test_strstr7)
     char *str = "hello world je suis fou en fait c'esst assez cool";
     char *str2 = "";
 
+    //printf("7) mon: %s\n", my_strstr(str, str2));
+    //printf("7) vrai: %s\n", strstr(str, str2));
     cr_assert_str_eq(my_strstr(str, str2), strstr(str, str2));
     dlclose(lib);
 }
